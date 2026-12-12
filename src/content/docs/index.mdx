@@ -1,0 +1,62 @@
+---
+title: Appunti del Corso
+description: Dispense didattiche — I.I.S.S. Alessandro Greppi (Dipartimento ICT).
+tableOfContents: false
+---
+import logoGreppi from '../../assets/greppi_net.png';
+
+export const base = (import.meta.env.BASE_URL || '/').replace(/\/+$/, '');
+
+export const moduli = [
+  {
+    badge: 'Modulo 1',
+    count: '1.1 + Ripasso',
+    title: '📘 Introduzione al Corso',
+    desc: 'Modulo di esempio: sostituisci titolo, descrizione e lezioni nella cartella src/content/docs/Lezioni/modulo1/.',
+    href: `${base}/lezioni/modulo1/00-overview1/`,
+  },
+  {
+    badge: 'Pratica',
+    count: 'Esercizi',
+    title: '🧪 Laboratorio & Esercizi',
+    desc: 'Raccolta separata delle attività pratiche, delle esercitazioni guidate e delle consegne di laboratorio.',
+    href: `${base}/lezioni/laboratorio/00-intro-lab/`,
+  },
+];
+
+<div class="home-dashboard not-content">
+  <section class="home-hero-card">
+    <img src={logoGreppi.src} alt="Logo Istituto Greppi" class="home-hero-logo" />
+    <div class="home-hero-body">
+      <span class="home-hero-kicker">Classe / Materia · I.I.S.S. Alessandro Greppi</span>
+      <p class="home-hero-lead">
+        Il presente materiale non rappresenta l'unica risorsa dalla quale studiare; si ribadisce l'importanza di:
+      </p>
+      <ul class="home-hero-list">
+        <li>prendere appunti durante le lezioni in aula</li>
+        <li>studiare regolarmente dal libro di testo</li>
+        <li>consultare il materiale condiviso dal docente</li>
+      </ul>
+      <p class="home-hero-author">Dispensa a cura del Docente — Dipartimento ICT</p>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="home-section-title">Percorso del Corso</h2>
+    <div class="module-grid">
+      {moduli.map((m) => (
+        <a
+          href={m.href}
+          class={m.highlight ? 'module-card module-card--highlight' : 'module-card'}
+        >
+          <div class="module-card-top">
+            <span class="module-badge">{m.badge}</span>
+            <span class="module-count">{m.count}</span>
+          </div>
+          <h3 class="module-title">{m.title}</h3>
+          <p class="module-desc">{m.desc}</p>
+        </a>
+      ))}
+    </div>
+  </section>
+</div>
