@@ -12,7 +12,7 @@ Questo modulo di esempio mostra la struttura standard delle dispense del Diparti
 - pagina **Overview** di apertura del modulo (`00-overview<N>.md`);
 - lezioni teoriche numerate (`<N>.<K>`) chiare e leggibili alla LIM;
 - pagina di **Ripasso Generale** con domande aperte a scomparsa;
-- sezione **Laboratorio & Esercizi** separata dalla teoria.
+- sottomodulo **`lab/`** dedicato alle attività pratiche ed esercitazioni del modulo.
 
 ### Indice delle Lezioni
 
@@ -22,5 +22,5 @@ Questo modulo di esempio mostra la struttura standard delle dispense del Diparti
 | **Ripasso** | Ripasso Generale del Modulo 1 |
 
 :::tip[Collegamento al Laboratorio]
-Per le attività pratiche e le esercitazioni operative consulta la sezione **🧪 Laboratorio & Esercizi** nella barra laterale.
+Per le attività pratiche e le esercitazioni guidate di questo modulo consulta il sottomodulo [**🧪 Laboratorio Modulo 1**](/template_corso_ict/lezioni/modulo1/lab/01-lab-esempio/).
 :::

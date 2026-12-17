@@ -7,6 +7,9 @@ export default defineConfig({
 	site: 'https://ictgreppi.github.io',
 	// TODO: sostituire con il nome del nuovo repository (es. '/informatica_quarta')
 	base: '/template_corso_ict',
+	markdown: {
+		gfm: true,
+	},
 	integrations: [
 		starlight({
 			// TODO: sostituire con il titolo del corso
@@ -47,12 +50,16 @@ export default defineConfig({
 				{
 					label: '📘 Modulo 1 — Introduzione',
 					collapsed: true,
-					autogenerate: { directory: 'Lezioni/modulo1' },
-				},
-				{
-					label: '🧪 Laboratorio & Esercizi',
-					collapsed: true,
-					autogenerate: { directory: 'Lezioni/laboratorio' },
+					items: [
+						{ slug: 'lezioni/modulo1/00-overview1' },
+						{ slug: 'lezioni/modulo1/01-lezione11' },
+						{ slug: 'lezioni/modulo1/02-ripasso1' },
+						{
+							label: '🧪 Laboratorio Modulo 1',
+							collapsed: false,
+							autogenerate: { directory: 'Lezioni/modulo1/lab' },
+						},
+					],
 				},
 			],
 		}),

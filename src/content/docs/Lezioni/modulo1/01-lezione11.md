@@ -20,10 +20,10 @@ Puoi formattare comandi, porte o identificatori inline come `192.168.1.0/24` o `
 | Elemento | Ruolo | Note |
 | :--- | :--- | :--- |
 | Teoria | Spiegazione concettuale | Moduli numerati `Lezioni/moduloN/` |
-| Laboratorio | Esercizi e pratica | Sezione dedicata `Lezioni/laboratorio/` |
+| Laboratorio | Esercizi e pratica | Sottomodulo dedicato `Lezioni/moduloN/lab/` |
 
 :::tip[Idea chiave]
-Mantieni le lezioni teoriche focalizzate sui concetti fondamentali, spostando le esercitazioni estese nella sezione Laboratorio.
+Mantieni le lezioni teoriche focalizzate su **1 ora d'aula** (`1.000–1.600` parole), spostando esercitazioni estese e script lunghi nel sottomodulo `lab/` del modulo.
 :::
 
 :::caution[Errore tipico in verifica]
@@ -44,7 +44,7 @@ Dal selettore del tema in alto a destra nella barra degli strumenti.
 
 <details>
 <summary>3. Dove vanno inseriti gli esercizi pratici lunghi?</summary>
-Nella sezione separata **🧪 Laboratorio & Esercizi** (`src/content/docs/Lezioni/laboratorio/`).
+Nel sottomodulo <strong>🧪 Laboratorio Modulo N</strong> (<code>src/content/docs/Lezioni/moduloN/lab/</code>).
 </details>
 
 ### Sintesi
